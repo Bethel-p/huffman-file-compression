@@ -1,0 +1,5 @@
+Huffman coding gives short codes to frequent bytes and longer codes to rare bytes.
+The tree is built by repeatedly merging the two nodes with the lowest frequencies.
+Because every byte sits at a leaf, no code can be the beginning of another code.
+The decoder rebuilds the same tree from the frequency table in the archive header.
+It then follows one edge per bit and writes a byte each time it reaches a leaf.
